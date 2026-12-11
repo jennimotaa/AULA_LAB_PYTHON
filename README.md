@@ -2,41 +2,52 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SEU-USUARIO/SEU-REPOSITORIO/blob/main/Data_Cleaning_and_Manipulation_Activity.ipynb)
 
-> **Missão do Dia:** Você acaba de assumir como **Mecânico(a) de Dados** em uma empresa de varejo! O relatório mensal de vendas quebrou porque está sendo alimentado por planilhas desorganizadas e inconsistentes. Seu objetivo é diagnosticar, limpar, cruzar e resumir esses dados usando **Python e Pandas no Google Colab**.
+> **Missão do Dia:** Você acaba de assumir como **Mecânico(a) de Dados** em uma empresa de varejo! O relatório mensal de vendas está falhando porque é alimentado por planilhas desorganizadas e inconsistentes. Seu objetivo é diagnosticar, limpar, cruzar e resumir esses dados usando **Python e Pandas no Google Colab**.
 
 ---
 
-## 🚀 Passo a Passo para Iniciar a Aula
+## 🎯 Objetivos de Aprendizagem
 
-### 1️⃣ Prepare os arquivos no seu computador
-1. Baixe e **extraia (descompacte)** o arquivo `data_cleaning_manipulation.zip` fornecido na plataforma.
-2. Localize os dois arquivos dentro da pasta `data/`:
-   - `sales_data.csv`
-   - `product_inventory.xlsx`
-
-### 2️⃣ Abra o Google Colab e suba os arquivos
-1. Clique no botão azul **"Open in Colab"** acima (ou acesse [colab.research.google.com](https://colab.research.google.com) e importe o arquivo `Data_Cleaning_and_Manipulation_Activity.ipynb`).
-2. Clique em **Arquivo > Salvar uma cópia no Drive** para garantir que suas alterações fiquem salvas.
-3. No menu lateral esquerdo do Colab, clique no ícone de **Pasta (📁)**.
-4. Clique no botão **Fazer upload para o armazenamento da sessão** (ícone de folha com seta para cima) e envie os arquivos `sales_data.csv` e `product_inventory.xlsx`.
-
-> ⚠️ **Atenção ao Caminho dos Arquivos:** Como você subiu os arquivos direto na raiz do Colab, lembre-se de alterar o caminho na **Tarefa 1** de `'../data/sales_data.csv'` para **`'sales_data.csv'`** (e o mesmo para `'product_inventory.xlsx'`).
+Ao final deste laboratório, você será capaz de:
+- Enviar arquivos locais (`CSV` e `Excel`) para o ambiente do **Google Colab** e trabalhar com caminhos de arquivo.
+- Importar conjuntos de dados e inspecionar estrutura, tipos e valores nulos com **Pandas**.
+- Tratar valores ausentes (`NaN`) e padronizar nomes de colunas para garantir consistência.
+- Cruzar tabelas usando chaves em comum com `pd.merge()`.
+- Gerar resumos agregados com `.groupby()` e `.agg()` e matrizes com `.pivot_table()`.
 
 ---
 
-## 📋 Roteiro das 5 Tarefas do Laboratório
+## 🚀 Passo a Passo para Começar
 
-| Tarefa | Objetivo | Principais Métodos Pandas |
+### 1. Prepare os arquivos no seu computador
+1. Baixe e **extraia (descompacte)** o arquivo `data_cleaning_manipulation.zip` fornecido na aula.
+2. Localize os arquivos `sales_data.csv` e `product_inventory.xlsx` dentro da pasta `data/`.
+
+### 2. Abra o notebook no Google Colab e faça o upload
+1. Clique no botão **Open in Colab** no topo deste `README.md` (ou abra o notebook diretamente no Google Colab).
+2. Vá em **Arquivo > Salvar uma cópia no Drive** para manter seu progresso salvo.
+3. No menu lateral esquerdo do Colab, clique no ícone de **Pasta (`📁`)**.
+4. Clique no ícone **Fazer upload para o armazenamento da sessão** (folha com seta para cima) e selecione `sales_data.csv` e `product_inventory.xlsx` do seu computador.
+5. **Atenção ao caminho:** Como os arquivos foram enviados para a raiz do ambiente do Colab, use `'sales_data.csv'` e `'product_inventory.xlsx'` na importação (em vez de `'../data/...'`). Caso precise, clique nos três pontinhos (`⋮`) ao lado do arquivo e escolha **Copiar caminho**.
+
+---
+
+## 📋 Resumo das 5 Tarefas do Laboratório
+
+| Tarefa | O que você vai fazer | Principais Recursos do Pandas |
 | :--- | :--- | :--- |
-| **Tarefa 1** | Importar CSV e Excel e inspecionar estrutura e tipos | `pd.read_csv()`, `pd.read_excel()`, `.info()`, `.head()` |
-| **Tarefa 2** | Preencher preço ausente com a média e padronizar chaves | `.fillna()`, `.mean()`, `.rename()` |
-| **Tarefa 3** | Cruzar vendas com catálogo de produtos | `pd.merge(..., how='left')` |
-| **Tarefa 4** | Calcular total de quantidade e preço por produto | `.groupby()`, `.agg()` |
-| **Tarefa 5** | Criar matriz de vendas por produto e data | `.pivot_table()` |
+| **Tarefa 1** | Importar os dois arquivos e inspecionar estrutura, colunas e nulos | `pd.read_csv()`, `pd.read_excel()`, `.info()`, `.head()` |
+| **Tarefa 2** | Preencher valor ausente em `Price` e padronizar nome da coluna de ID | `.fillna()`, `.mean()`, `.rename()` |
+| **Tarefa 3** | Cruzar os dados de vendas com o inventário de produtos | `pd.merge(..., on=..., how='left')` |
+| **Tarefa 4** | Agrupar por produto e somar quantidades e preços | `.groupby()`, `.agg()` |
+| **Tarefa 5** | Montar tabela dinâmica com produtos nas linhas e datas nas colunas | `.pivot_table()`, `.fillna('')` |
 
 ---
 
-## 💡 Dicas Rápidas para o Google Colab
-- **Atalho de execução:** Use `Shift + Enter` para rodar a célula atual e ir para a próxima.
-- **Copiar caminho:** Se der `FileNotFoundError`, clique nos 3 pontinhos (`⋮`) ao lado do arquivo no menu esquerdo do Colab e escolha **Copiar caminho**.
-- **Sessão temporária:** Se o Colab desconectar por inatividade, basta fazer o upload dos dois arquivos novamente no painel lateral.
+## ✅ Checklist Antes de Encerrar
+
+- [ ] Fiz o upload de `sales_data.csv` e `product_inventory.xlsx` no Google Colab.
+- [ ] Inspecionei os dados e identifiquei o valor ausente e a diferença no nome da coluna de ID.
+- [ ] Limpei e padronizei os dados sem perder registros de vendas.
+- [ ] Executei o `merge`, o `groupby` e a `pivot_table` com sucesso.
+- [ ] Baixei minha cópia do `.ipynb` (`Arquivo > Fazer download > Fazer download do .ipynb`) e respondi à autoavaliação **DA-FM-TUC-AS5** no Canvas.
