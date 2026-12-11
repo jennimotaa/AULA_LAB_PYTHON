@@ -1,6 +1,6 @@
 # 🔧 Lab Python 01: Limpeza e Manipulação de Dados com Pandas
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SEU-USUARIO/SEU-REPOSITORIO/blob/main/Data_Cleaning_and_Manipulation_Activity.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jennimotaa/AULA_LAB_PYTHON/blob/main/Lab_Python_01_Limpeza_e_Manipulacao_Dados.ipynb)
 
 > **Missão do Dia:** Você acaba de assumir como **Mecânico(a) de Dados** em uma empresa de varejo! O relatório mensal de vendas está falhando porque é alimentado por planilhas desorganizadas e inconsistentes. Seu objetivo é diagnosticar, limpar, cruzar e resumir esses dados usando **Python e Pandas no Google Colab**.
 
